@@ -1,11 +1,5 @@
 # E.T. O Extraterrestre
 
-## Documentação do Projeto
-
-Projeto acadêmico desenvolvido na Unity, inspirado em uma das cenas mais marcantes do filme E.T. O Extraterrestre.
-
-O projeto consiste na recriação interativa de uma sequência de fuga, na qual o jogador controla Elliott e E.T. enquanto tenta escapar dos agentes do governo em um ambiente urbano.
-
 ## Sobre o Projeto
 
 A proposta foi transformar uma cena cinematográfica em uma experiência interativa utilizando a Unity Engine e a linguagem de programação C#.
