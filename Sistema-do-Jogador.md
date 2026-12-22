@@ -1,5 +1,3 @@
-# Sistema do Jogador
-
 ## Visão Geral
 
 O sistema do jogador é responsável por controlar o deslocamento do personagem durante a experiência.
