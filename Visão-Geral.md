@@ -1,5 +1,3 @@
-# Visão Geral
-
 ## Objetivo do Projeto
 
 O objetivo do projeto foi selecionar uma cena específica de um filme e transformá-la em uma experiência interativa utilizando a Unity Engine.
