@@ -1,5 +1,3 @@
-# Narrativa e Jogabilidade
-
 ## Contexto Narrativo
 
 O projeto é inspirado no filme E.T. O Extraterrestre, que conta a história de um extraterrestre que acaba sendo deixado na Terra e estabelece uma amizade com um garoto chamado Elliott.
