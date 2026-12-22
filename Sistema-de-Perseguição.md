@@ -1,5 +1,3 @@
-# Sistema de Perseguição
-
 ## Visão Geral
 
 O sistema de movimentação dos agentes é responsável por controlar o deslocamento automatizado das viaturas pelo cenário.
