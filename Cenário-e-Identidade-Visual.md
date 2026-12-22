@@ -1,5 +1,3 @@
-# Cenário e Identidade Visual
-
 ## Visão Geral
 
 A construção visual do projeto teve como objetivo recriar um ambiente urbano inspirado na sequência de perseguição do filme E.T. O Extraterrestre.
