@@ -1,5 +1,3 @@
-# Equipe e Referências
-
 ## Equipe de Desenvolvimento
 
 O projeto foi desenvolvido por dois integrantes, com divisão de responsabilidades entre programação, construção do ambiente, documentação e identidade visual.
