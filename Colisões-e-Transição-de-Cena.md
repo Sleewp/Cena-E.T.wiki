@@ -1,5 +1,3 @@
-# Colisões e Transição de Cena
-
 ## Visão Geral
 
 O projeto utiliza diferentes sistemas de colisão para controlar a interação do jogador com os elementos do cenário.
