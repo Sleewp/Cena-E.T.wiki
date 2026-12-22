@@ -1,5 +1,3 @@
-# Arquitetura e Tecnologias
-
 ## Visão Técnica
 
 O projeto foi desenvolvido utilizando a Unity Engine, com implementação das mecânicas e sistemas de interação por meio da linguagem C#.
