@@ -73,13 +73,43 @@ Representa o conforto e a segurança associados à relação de amizade entre El
 Representa a natureza, o crescimento e a esperança, elementos presentes na identidade visual do filme.
 
 ## 5. Galeria do Projeto
+<br>
 
-Esta seção reúne imagens do ambiente tridimensional, personagens, obstáculos e elementos visuais desenvolvidos durante o projeto.
+### Arte conceitual
+<br>
 
-As imagens devem apresentar:
+![IMG-20241129-WA0027.jpg](https://github.com/user-attachments/assets/ebd7277e-1a8b-43a7-a566-78061f70d3af)
+<br>
 
-- Visão geral do cenário.
-- Construções e vegetação.
-- Personagens e veículos.
-- Obstáculos distribuídos pelo percurso.
-- Elementos visuais da cena final.
+### Cenário
+<br>
+
+![IMG-20241125-WA0006.jpg](https://github.com/user-attachments/assets/ccedb43c-f842-4ecc-9db9-6265346c0733)
+<br>
+
+![Captura de tela 2024-11-27 103057](https://github.com/user-attachments/assets/2c7a20fe-cdd7-4d71-93a4-7b38f214dd76)
+<br>
+
+### Obstáculos
+<br>
+
+![image](https://github.com/user-attachments/assets/5b7f1594-0976-4180-bd54-29123562dd13)
+<br>
+
+![Captura de tela 2024-11-27 103830](https://github.com/user-attachments/assets/b7e60857-10d3-443d-89ed-ea963e2b036e)
+<br>
+
+### Personagem
+<br>
+
+![Captura de tela 2024-11-21 111308](https://github.com/user-attachments/assets/2774813b-64bd-4cc1-b5b3-f3c7a0109e80)
+<br>
+
+![Captura de tela 2024-11-21 111850](https://github.com/user-attachments/assets/3af1266b-34cc-4146-8e1a-e4820b4f7473)
+<br>
+
+![Captura de tela 2024-11-21 113016](https://github.com/user-attachments/assets/0f326dcc-d1f2-4be1-9a37-b5bdcc1bb788)
+<br>
+
+![Captura de tela 2024-11-21 113912](https://github.com/user-attachments/assets/a5ff03f3-0349-4542-8de5-fb703bba30b0)
+<br>
